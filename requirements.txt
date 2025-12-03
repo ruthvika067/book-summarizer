@@ -1,0 +1,8 @@
+streamlit
+transformers
+huggingface_hub
+pdfplumber
+python-docx
+pymongo
+bcrypt
+python-dotenv
