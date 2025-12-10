@@ -1,8 +1,47 @@
-streamlit
-transformers
-huggingface_hub
-pdfplumber
-python-docx
-pymongo
-bcrypt
-python-dotenv
+# -----------------------------
+# Core Application
+# -----------------------------
+streamlit>=1.30.0
+
+# -----------------------------
+# NLP & Model Handling
+# -----------------------------
+transformers>=4.38.0
+huggingface_hub>=0.20.0
+torch>=2.0.0          # required by transformers
+
+# -----------------------------
+# File Text Extraction
+# -----------------------------
+pdfplumber>=0.10.0
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+chardet>=5.2.0        # encoding detection for TXT files
+
+# -----------------------------
+# Database
+# -----------------------------
+pymongo>=4.6.0        # MongoDB driver (do NOT use sqlite3 here)
+
+# -----------------------------
+# Authentication & Security
+# -----------------------------
+bcrypt==4.0.1
+itsdangerous>=2.1.0   # secure tokens (password reset, email links)
+
+# -----------------------------
+# Environment Variables
+# -----------------------------
+python-dotenv>=1.0.0
+
+# -----------------------------
+# Optional OCR (Scanned PDFs)
+# -----------------------------
+pytesseract>=0.3.10
+Pillow>=10.0.0
+pdf2image>=1.17.0
+
+# -----------------------------
+# Logging & Utilities
+# -----------------------------
+tqdm>=4.66.0          # progress bars (optional)
